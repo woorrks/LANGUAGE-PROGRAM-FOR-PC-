@@ -1,0 +1,21 @@
+# website.ai - Build a simple website
+# This example shows how to create web content with PromptLang
+
+context: web development html css
+
+# Create HTML structure
+create a simple personal portfolio website with HTML5
+-> index.html
+
+# Add styling
+create CSS styles for the portfolio website with modern design
+-> styles.css
+
+# Add interactivity
+add JavaScript to make the website interactive with a dark mode toggle
+-> script.js
+
+# Explain the structure
+explain the structure of the website and how the files work together
+
+clear context
