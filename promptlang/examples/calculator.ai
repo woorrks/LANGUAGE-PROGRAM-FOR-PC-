@@ -1,0 +1,20 @@
+# calculator.ai - Create a Python calculator
+# This example shows how to generate code with PromptLang
+
+context: python programming
+
+# Create a basic calculator
+create a simple calculator class with add, subtract, multiply, and divide methods
+-> calculator.py
+
+# Add error handling
+update the calculator to handle division by zero gracefully
+
+# Create tests
+create unit tests for the calculator using pytest
+-> test_calculator.py
+
+# Explain the code
+explain how the calculator works in simple terms
+
+clear context

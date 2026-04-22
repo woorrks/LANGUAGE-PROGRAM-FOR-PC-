@@ -1,0 +1,12 @@
+# hello.ai - Your first PromptLang program
+# This is a simple example to get started
+
+# Greet the user
+say hello and introduce yourself
+
+# Create a simple Python script
+-> hello.py
+write a python hello world program
+
+# Explain what we did
+explain briefly what the hello world program does

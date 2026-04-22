@@ -1,0 +1,19 @@
+# quicksort.ai - Learn about algorithms
+# This example shows how to use PromptLang for learning
+
+context: computer science algorithms
+
+# Ask for explanation
+explain the quicksort algorithm in simple terms
+
+# Get implementation
+write a python implementation of quicksort with comments
+-> quicksort.py
+
+# Show example usage
+add example usage showing how to call the quicksort function
+
+# Compare with other sorts
+compare quicksort with mergesort and explain when to use each
+
+clear context
